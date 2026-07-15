@@ -1,0 +1,28 @@
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: 
+remote: - GITHUB PUSH PROTECTION        
+remote:   —————————————————————————————————————————        
+remote:     Resolve the following violations before pushing again        
+remote: 
+remote:     - Push cannot contain secrets        
+remote: 
+remote:             
+remote:      (?) Learn how to resolve a blocked push        
+remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push        
+remote:             
+remote:             
+remote:       —— Mapbox Secret Access Token ————————————————————————        
+remote:        locations:        
+remote:          - commit: f3ae9ace6fc1cf468193137d0b56c6d5cac8eb13        
+remote:            path: blog_enterprise/static/assets/js/plugins/leaflet.js:8        
+remote:          - commit: f3ae9ace6fc1cf468193137d0b56c6d5cac8eb13        
+remote:            path: blog_enterprise/static/assets/js/plugins/leaflet.js:50        
+remote:             
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+remote:        https://github.com/Kisna-Marmol/blog/security/secret-scanning/unblock-secret/3GW9oGKJOGwymmOaT3i6TF853mT        
+remote:             
+remote: 
+remote: 
+To https://github.com/Kisna-Marmol/blog
+ ! [remote rejected] main -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/Kisna-Marmol/blog'
